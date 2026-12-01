@@ -1,0 +1,12 @@
+{
+  "format": 1,
+  "id": "io.github.jinxemu.companion",
+  "name": "JiNX",
+  "version": "0.1.0",
+  "minApi": 2,
+  "main": "main.qml",
+  "icon": "icon-symbolic.svg",
+  "service": "service.py",
+  "homepage": "https://github.com/jinxemu/JiNX-Companion",
+  "description": "JiNX Companion: a game's map, inventory and recipes on the second screen, with fast travel and item actions, through JiNX's companion channel."
+}
